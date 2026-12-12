@@ -113,6 +113,12 @@ footer {
     text-align: center;
 }
 
+img {
+    display: flex;
+    flex-direction: column;
+    max-width: 700px;
+}
+
 .button {
     background-color: var(--color-accent);
     color: var(--color-surface);
